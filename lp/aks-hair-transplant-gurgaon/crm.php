@@ -82,7 +82,7 @@ function aks_lp_crm_payload(array $post, $pageUrl)
     // Attribution: campaign parameters in the LP URL (form fields with the same name win)
     $q = [];
     parse_str((string) parse_url((string) $pageUrl, PHP_URL_QUERY), $q);
-    $aliases = ['campaignid' => 'campaign_id', 'adgroupid' => 'adgroup_id', 'creative' => 'ad_id', 'adid' => 'ad_id'];
+    $aliases = ['campaignid' => 'campaign_id', 'gad_campaignid' => 'campaign_id', 'adgroupid' => 'adgroup_id', 'gad_adgroupid' => 'adgroup_id', 'creative' => 'ad_id', 'adid' => 'ad_id'];
     foreach ($aliases as $from => $to) {
         if (!empty($q[$from]) && empty($q[$to])) {
             $q[$to] = $q[$from];
