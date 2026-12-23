@@ -1,0 +1,39 @@
+/* ===== BASE ===== */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== HEADER ===== */
+@media(max-width:640px){.hdr img{height:36px}.hdr .tel{display:none}.hdr .btn{min-height:44px;padding:10px 14px;font-size:15px}.hdr-wa{width:44px;padding:0!important;border-radius:50%}.hdr-wa .wa-txt{display:none}.hdr-wa .ico{width:24px;height:24px}}
+
+/* ===== HERO ===== */
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:24px}.hero-img{aspect-ratio:4/3}}
+
+/* ===== RIGHT CLINIC ===== */
+@media(max-width:640px){.rc{grid-template-columns:auto minmax(0,1fr)}.rc .btn{grid-column:1/-1}}
+
+/* ===== COST + PROCESS ===== */
+@media(max-width:640px){.cost{grid-template-columns:1fr}}
+
+/* ===== DOCTOR ===== */
+@media(max-width:860px){.doc .wrap{grid-template-columns:1fr}.doc-img{max-width:420px;margin:0 auto;width:100%}}
+
+/* ===== WHAT TO ASK ===== */
+@media(max-width:640px){table{font-size:14px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}td{border:0;padding:4px 16px;width:auto!important}td.aks{background:none}td.aks::before{content:"AKS Clinic: ";font-weight:800;color:var(--plum)}td:last-child::before{content:"Ask others: ";font-weight:800;color:var(--navy)}}
+
+/* ===== VISIT + MAP ===== */
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+
+/* ===== FOOTER ===== */
+@media(min-width:721px){.ftr{padding-bottom:36px}}
+
+/* ===== MOBILE STICKY BAR ===== */
+@media(max-width:720px){.mbar{display:flex}}
+
+/* ===== HEADER – keep WhatsApp + Call in one row on phones ===== */
+@media(max-width:640px){.hdr{padding:8px 14px}.hdr .wrap{gap:8px}.hdr .btns{flex-wrap:nowrap;gap:8px;flex:none}.hdr img{height:30px}.hdr .btn-p{padding:10px 12px;font-size:14px;white-space:nowrap}}
+@media(max-width:360px){.hdr img{height:24px}.hdr-wa{width:40px!important;min-height:40px!important}.hdr .btn-p{min-height:40px;padding:8px 10px;font-size:13px}}
+
+/* ===== RIGHT CLINIC card – stacked on phones ===== */
+@media(max-width:640px){.rc{grid-template-columns:1fr;text-align:center;gap:12px;padding:20px 18px}.rc>img{margin:0 auto;width:140px!important}.rc b{display:block;margin-bottom:4px}}
+
+/* ===== REVISION + DONOR – full-width buttons on phones ===== */
+@media(max-width:640px){.rdc{padding:22px 20px}.rdc .btn{width:100%;text-align:center;padding:14px 16px}}

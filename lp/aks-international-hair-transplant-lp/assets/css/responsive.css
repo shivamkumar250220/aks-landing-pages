@@ -1,0 +1,38 @@
+/* =========================================================
+   AKS International Hair Transplant LP – Responsive styles
+   Load AFTER style.css
+   ========================================================= */
+
+/* Reduced motion */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Footer – desktop */
+@media(min-width:721px){.ftr{padding-bottom:36px}}
+
+/* <= 860px : tablet */
+@media(max-width:860px){
+.hero .wrap{grid-template-columns:1fr;gap:24px}
+.hero-img{aspect-ratio:4/3}
+.doc .wrap{grid-template-columns:1fr}
+.doc-img{max-width:420px;margin:0 auto;width:100%}
+}
+
+/* <= 720px : mobile sticky bar */
+@media(max-width:720px){.mbar{display:flex}}
+
+/* <= 640px : mobile */
+@media(max-width:640px){
+.hdr img{height:36px}
+.hdr .tel{display:none}
+.hdr .btn{min-height:44px;width:48px;padding:0;font-size:15px}
+.hdr .btn .lbl{display:none}
+.hdr .btn .ico{width:26px;height:26px}
+
+table{font-size:14px}
+thead{display:none}
+tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}
+td{border:0;padding:4px 16px;width:auto!important}
+td.aks{background:none}
+td.aks::before{content:"AKS Clinic: ";font-weight:800;color:var(--plum)}
+td:last-child::before{content:"Ask others: ";font-weight:800;color:var(--navy)}
+}

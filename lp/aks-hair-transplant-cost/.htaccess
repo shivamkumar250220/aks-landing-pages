@@ -1,0 +1,10 @@
+<Files "leads_log.txt">
+AuthType Basic
+AuthName "Leads Log"
+AuthUserFile /home/direzpxs/landing.directhairtransplant.in/lp/aks-hair-transplant-cost/.htpasswd
+Require valid-user
+</Files>
+
+<Files ".htpasswd">
+Require all denied
+</Files>
