@@ -189,3 +189,24 @@ header.top{position:sticky;top:0;z-index:100}
 .sec:not(.alt-bg):not(.final)+.sec:not(.alt-bg):not(.final),.sec.alt-bg+.sec.alt-bg{padding-top:0}
 .track{padding-bottom:4px}
 .docs.single{grid-template-columns:minmax(0,1fr);max-width:760px}
+
+/* call / whatsapp popup: capture number before opening tel: / wa.me */
+.ctapopup{display:none;position:fixed;left:16px;bottom:96px;z-index:999999;width:304px;max-width:88vw}
+.ctapopup-card{background:#fff;border-radius:16px;box-shadow:0 14px 40px rgba(13,17,100,.32);overflow:hidden}
+.ctapopup-head{background:var(--br);padding:13px 14px 13px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ctapopup-head p{margin:0;color:#fff;font-weight:700;font-size:.92rem;line-height:1.3;display:flex;align-items:center;font-family:Montserrat,sans-serif}
+.ctapopup-x{background:rgba(255,255,255,.2);border:none;color:#fff;width:26px;height:26px;border-radius:50%;font-size:1.05rem;line-height:1;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;padding:0}
+.ctapopup-x:hover{background:rgba(255,255,255,.34)}
+.ctapopup-body{padding:16px}
+.ctapopup-input{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ctapopup-input span{background:var(--cream);color:var(--mut);font-weight:700;padding:.6rem .75rem;display:flex;align-items:center}
+.ctapopup-input input{border:none;padding:.6rem .75rem;font-size:14px;flex:1;min-width:0;font-family:inherit}
+.ctapopup-input input:focus{outline:none}
+.ctapopup-btn{display:block;width:100%;margin-top:10px;border:none;border-radius:999px;padding:.7rem 1.2rem;font-weight:700;font-size:15px;color:#fff;cursor:pointer;font-family:Montserrat,sans-serif}
+.ctapopup-btn-call{background:var(--br)}
+.ctapopup-btn-wa{background:var(--wa)}
+#whatsappPopup .ctapopup-head{background:var(--wa)}
+
+@media (max-width:420px){
+  .ctapopup{bottom:80px;left:10px;width:280px}
+}
