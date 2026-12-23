@@ -42,8 +42,10 @@ const ATTR_KEY='aks_attr';
 let attr={};
 try{attr=JSON.parse(sessionStorage.getItem(ATTR_KEY)||'{}')}catch(_){}
 const qs=new URLSearchParams(location.search);
-if(TRACK_KEYS.some(k=>qs.get(k))){
+if(TRACK_KEYS.some(k=>qs.get(k))||qs.get('gad_campaignid')||qs.get('gad_adgroupid')){
 attr={};TRACK_KEYS.forEach(k=>{const v=qs.get(k);if(v)attr[k]=v});
+if(!attr.campaign_id&&qs.get('gad_campaignid'))attr.campaign_id=qs.get('gad_campaignid');
+if(!attr.adgroup_id&&qs.get('gad_adgroupid'))attr.adgroup_id=qs.get('gad_adgroupid');
 attr.landing_page_url=location.href;attr.referrer_url=document.referrer||'';
 }
 if(!attr.landing_page_url){attr.landing_page_url=location.href;attr.referrer_url=document.referrer||''}

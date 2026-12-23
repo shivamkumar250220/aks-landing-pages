@@ -4,14 +4,11 @@
    THIS landing page only (aks-clinic-brand-lp). Mirrors crm.php's
    capture style, but with its own call / whatsapp source tokens so
    popup leads are distinguishable in AtomCRM from the main form.
-
-   TODO: replace with the real call/whatsapp CRM source tokens for this
-   page before going live.
    ===================================================================== */
 const ATOM_CAPTURE_URL = 'https://atomcrm.ai/api/capture/Quzp93Iajylbg3i5tqxmJ8NKvcuhb2A1RCYRUDFTfJ2worHK';
 const ATOM_POPUP_TOKENS = [
-    'call'     => 'TODO_REPLACE_WITH_REAL_CALL_TOKEN',
-    'whatsapp' => 'TODO_REPLACE_WITH_REAL_WHATSAPP_TOKEN',
+    'call'     => 'ZpbLgnzAF1xTR3dsBAg43TNYj3SeyUdUqI5puLNFA8WhlNas',
+    'whatsapp' => 'wdftqn1UtfWiEGjHuGTgOlFAzJg4ce49YSymGpCP24tToKs6',
 ];
 const POPUP_LABEL = 'AKS Clinic brand LP (popup)';
 
