@@ -7,15 +7,13 @@
  * wbraid, fbclid, msclkid, campaign_id, adgroup_id, ad_id, keyword, device, fbc, fbp
  * capture as the main lead form -- parsed straight from the landing page URL the visitor
  * sent, so whatever query string the ad added is tracked without listing each param here.
- *
- * TODO: replace with the real call/whatsapp CRM source tokens for this page before going live.
  */
 
 require __DIR__ . '/crm.php';
 
 const AKS_POPUP_CRM_TOKENS = [
-    'call'     => 'TODO_REPLACE_WITH_REAL_CALL_TOKEN',
-    'whatsapp' => 'TODO_REPLACE_WITH_REAL_WHATSAPP_TOKEN',
+    'call'     => 'FtkzNR3aE7D6YK7qHtSPTTlPpxDani6nMwoU8kjG6hWbUuV4',
+    'whatsapp' => 'qH9c239ap47HILUPvolHwg4LcLEiU8iGGJlHeCEasy7dGfNf',
 ];
 const AKS_POPUP_LABEL = 'aks-hair-transplant-generic (popup)';
 
