@@ -62,8 +62,8 @@ $wa_href = 'https://wa.me/' . $whatsapp_number . '?text=' . rawurlencode($whatsa
 <div class="wrap">
 <img src="<?= $img ?>logo.webp" alt="AKS Clinic – Hair Transplant Clinic" width="230" height="46">
 <div class="btns">
-<a class="tel" href="tel:<?= e($phone_number) ?>" aria-label="Call <?= e($phone_display) ?>"><?= $phone_icon ?><span class="lbl">Call</span></a>
-<a class="btn btn-w js-wa" href="<?= e($wa_href) ?>" aria-label="WhatsApp">
+<a class="tel call_popup_open" href="tel:<?= e($phone_number) ?>" aria-label="Call <?= e($phone_display) ?>"><?= $phone_icon ?><span class="lbl">Call</span></a>
+<a class="btn btn-w js-wa whatsapp_popup_open" href="<?= e($wa_href) ?>" aria-label="WhatsApp">
 <?= $wa_icon ?><span class="lbl">WhatsApp</span></a>
 </div>
 </div>
@@ -84,7 +84,7 @@ $wa_href = 'https://wa.me/' . $whatsapp_number . '?text=' . rawurlencode($whatsa
 </ul>
 <div class="btns">
 <a class="btn btn-p" href="#assessment" style="background:#fff;color:var(--plum)">Get Free Online Assessment</a>
-<a class="btn btn-w js-wa" href="<?= e($wa_href) ?>"><?= $wa_icon ?>WhatsApp Us</a>
+<a class="btn btn-w js-wa whatsapp_popup_open" href="<?= e($wa_href) ?>"><?= $wa_icon ?>WhatsApp Us</a>
 </div>
 </div>
 </div>
@@ -333,7 +333,7 @@ $wa_href = 'https://wa.me/' . $whatsapp_number . '?text=' . rawurlencode($whatsa
 <p class="sub" style="margin-bottom:28px;font-size:18px">Hair loss is progressive. Get your free online assessment while your donor hair is strong.</p>
 <div class="btns" style="justify-content:center">
 <a class="btn" href="#assessment" style="background:#fff;color:var(--plum)">Get Free Online Assessment</a>
-<a class="btn btn-w js-wa" href="<?= e($wa_href) ?>"><?= $wa_icon ?>Chat on WhatsApp</a>
+<a class="btn btn-w js-wa whatsapp_popup_open" href="<?= e($wa_href) ?>"><?= $wa_icon ?>Chat on WhatsApp</a>
 </div>
 </div>
 </section>
@@ -342,21 +342,42 @@ $wa_href = 'https://wa.me/' . $whatsapp_number . '?text=' . rawurlencode($whatsa
 <footer class="ftr">
 <div class="wrap">
 <div><img src="<?= $img ?>logo.webp" alt="AKS Clinic" loading="lazy">C Block-1070, Sushant Lok 1, Near Vyapar Kendra,<br>Sector 43, Gurugram, Haryana 122001, India</div>
-<div class="fcontact"><span><?= $phone_icon ?>Phone: <a href="tel:<?= e($phone_number) ?>"><?= e($phone_display) ?></a></span><span><?= $wa_icon ?>WhatsApp: <a class="js-wa" href="<?= e($wa_href) ?>"><?= e($whatsapp_display) ?></a></span></div>
+<div class="fcontact"><span><?= $phone_icon ?>Phone: <a class="call_popup_open" href="tel:<?= e($phone_number) ?>"><?= e($phone_display) ?></a></span><span><?= $wa_icon ?>WhatsApp: <a class="js-wa whatsapp_popup_open" href="<?= e($wa_href) ?>"><?= e($whatsapp_display) ?></a></span></div>
 </div>
 <div class="wrap" style="margin-top:16px;font-size:12px;display:block">Results vary from person to person. Cost depends on the case. © AKS Clinic</div>
 </footer>
 
 <!-- MOBILE STICKY BAR -->
 <nav class="mbar" aria-label="Quick contact">
-<a href="tel:<?= e($phone_number) ?>" style="border:1.5px solid var(--navy);color:var(--navy)"><?= $phone_icon ?>Call</a>
-<a class="js-wa" href="<?= e($wa_href) ?>" style="background:var(--wa);color:#fff"><?= $wa_icon ?>WhatsApp</a>
+<a class="call_popup_open" href="tel:<?= e($phone_number) ?>" style="border:1.5px solid var(--navy);color:var(--navy)"><?= $phone_icon ?>Call</a>
+<a class="js-wa whatsapp_popup_open" href="<?= e($wa_href) ?>" style="background:var(--wa);color:#fff"><?= $wa_icon ?>WhatsApp</a>
 <a href="#assessment" style="background:var(--plum);color:#fff"><?= $quote_icon ?>Free Quote</a>
 </nav>
 
 <script>
 window.SITE = <?= json_encode(['waNumber' => $whatsapp_number, 'waText' => $whatsapp_message], JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?>;
 </script>
+<!-- CALL / WHATSAPP POPUP: capture the visitor's number before opening tel: / wa.me -->
+<div class="ctapopup" id="callPopup" role="dialog" aria-label="Enter your number to call">
+  <div class="ctapopup-card">
+    <div class="ctapopup-head"><p>Enter your number, we'll connect the call</p><button type="button" class="ctapopup-x" onclick="closeCallPopup()" aria-label="Close">&times;</button></div>
+    <div class="ctapopup-body">
+      <div class="ctapopup-input ctapopup-input-plain"><input type="tel" inputmode="tel" id="callPopupPhone" maxlength="16" placeholder="Number with country code, e.g. +971…"></div>
+      <button type="button" class="ctapopup-btn ctapopup-btn-call call_popup_submit" id="callPopupSubmit" style="display:none">Call Now</button>
+    </div>
+  </div>
+</div>
+
+<div class="ctapopup" id="whatsappPopup" role="dialog" aria-label="Enter your number to chat on WhatsApp">
+  <div class="ctapopup-card">
+    <div class="ctapopup-head"><p>Enter your number to chat</p><button type="button" class="ctapopup-x" onclick="closeWhatsappPopup()" aria-label="Close">&times;</button></div>
+    <div class="ctapopup-body">
+      <div class="ctapopup-input ctapopup-input-plain"><input type="tel" inputmode="tel" id="whatsappPopupPhone" maxlength="16" placeholder="Number with country code, e.g. +971…"></div>
+      <button type="button" class="ctapopup-btn ctapopup-btn-wa whatsapp_popup_submit" id="whatsappPopupSubmit" style="display:none">Chat Now</button>
+    </div>
+  </div>
+</div>
+
 <script src="assets/js/custom.js?v=<?= $ver ?>"></script>
 </body>
 </html>

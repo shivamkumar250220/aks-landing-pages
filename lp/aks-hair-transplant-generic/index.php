@@ -26,8 +26,8 @@
 <header class="top"><div class="wrap">
  <div class="logo"><img src="assets/images/logo.webp" alt="AKS Clinic – Hair and Skin" width="440" height="86"></div>
  <div class="top-cta">
-  <a class="tc-call cta-call" href="tel:08595300300" aria-label="Call"><i class="fa-solid fa-phone"></i><span class="cta-txt">Call Now</span></a>
-  <a class="tc-wa cta-whatsapp" href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="cta-txt">WhatsApp</span></a>
+  <a class="tc-call cta-call call_popup_open" href="tel:08595300300" aria-label="Call"><i class="fa-solid fa-phone"></i><span class="cta-txt">Call Now</span></a>
+  <a class="tc-wa cta-whatsapp whatsapp_popup_open" href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="cta-txt">WhatsApp</span></a>
   <a class="tc-book" href="#lead" aria-label="Book Consultation"><i class="fa-regular fa-calendar-check"></i><span class="cta-txt">Book Consultation</span></a>
  </div>
 </div></header>
@@ -63,7 +63,7 @@
   <button type="submit">Book My Consultation <i class="fa-solid fa-arrow-right"></i></button>
  </form>
  <p class="fnote"><i class="fa-solid fa-lock"></i> Your details are 100% private. Our team calls within working hours.</p>
- <div class="alt"><a class="a-call cta-call" href="tel:08595300300"><i class="fa-solid fa-phone"></i> Call Now</a><a class="a-wa cta-whatsapp" href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div>
+ <div class="alt"><a class="a-call cta-call call_popup_open" href="tel:08595300300"><i class="fa-solid fa-phone"></i> Call Now</a><a class="a-wa cta-whatsapp whatsapp_popup_open" href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div>
 </div>
     <ul class="m-pts"><li><i class="fa-solid fa-user-doctor"></i><b>17+ Yrs</b><span>Hair transplant experience</span></li><li><i class="fa-solid fa-users"></i><b>3,200+</b><span>Hair transplants performed</span></li><li><i class="fa-solid fa-calendar-check"></i><b>2 Days</b><span>Resume work · minimally invasive</span></li><li class="rate"><span class="r-row"><b>4.9★</b><em>Google</em></span><span class="r-row"><b>5.0★</b><em>Practo</em></span></li></ul>
    </div>
@@ -88,8 +88,8 @@
   <p class="disc">Results vary from person to person.</p>
   <div class="cta-row">
   <a href="#lead" class="btn-gold" data-ev="cta_form">I Want Results Like These <i class="fa-solid fa-arrow-right"></i></a>
-  <a href="tel:08595300300" class="btn-ghost cta-call"><i class="fa-solid fa-phone"></i> Call Now</a>
-  <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+  <a href="tel:08595300300" class="btn-ghost cta-call call_popup_open"><i class="fa-solid fa-phone"></i> Call Now</a>
+  <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp whatsapp_popup_open"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
 </div>
  </div></section><!-- ============================================================
      AKS CLINIC — "AKS vs Other Clinics" comparison section
@@ -254,7 +254,7 @@
      <li><i class="fa-solid fa-route"></i><span><b>Personal treatment plan</b> — DHT Tricho Fusion® or Bio-Stimulated FUE</span></li>
     </ul>
     <div class="cta-row"><a href="#lead" class="btn-gold">Claim My Consultation Slot <i class="fa-solid fa-arrow-right"></i></a>
-    <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></div>
+    <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp whatsapp_popup_open"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></div>
    </div>
    <img src="assets/images/aks-3d-hairline-simulation.webp" alt="AI 3D hair transplant simulation at AKS Clinic" loading="lazy" width="1000" height="1000" style="height:auto;aspect-ratio:1/1">
   </div>
@@ -266,8 +266,8 @@
   <div class="ratings"><img src="assets/images/google-rating.webp" alt="Google rating 4.9" loading="lazy" width="200" height="70"><img src="assets/images/practo-rating.webp" alt="Practo rating 5.0, 1662 patient stories" loading="lazy" width="200" height="70"><img src="assets/images/trust-rating.webp" alt="Trustpilot rating" loading="lazy" width="200" height="70"></div>
   <div class="cta-row">
   <a href="#lead" class="btn-gold" data-ev="cta_form">Book My Consultation <i class="fa-solid fa-arrow-right"></i></a>
-  <a href="tel:08595300300" class="btn-ghost cta-call"><i class="fa-solid fa-phone"></i> Call Now</a>
-  <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+  <a href="tel:08595300300" class="btn-ghost cta-call call_popup_open"><i class="fa-solid fa-phone"></i> Call Now</a>
+  <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp whatsapp_popup_open"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
 </div>
  </div></section><section class="sec reveal">
  <div class="container">
@@ -296,21 +296,42 @@
   <h2 class="h2">Hair Loss Is Progressive. Plan Your Hairline While Your Donor Hair Is Strong.</h2>
   <p>Book your complimentary consultation and see your new hairline in 3D.</p>
   <div class="cta-row"><a href="#lead" class="btn-gold">Book My Consultation <i class="fa-solid fa-arrow-right"></i></a>
-  <a href="tel:08595300300" class="btn-ghost cta-call"><i class="fa-solid fa-phone"></i> Call Now</a>
-  <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></div>
+  <a href="tel:08595300300" class="btn-ghost cta-call call_popup_open"><i class="fa-solid fa-phone"></i> Call Now</a>
+  <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener" class="btn-wa cta-whatsapp whatsapp_popup_open"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></div>
  </div>
 </section>
 
 <footer><div class="container f-in">
  <div><img class="f-logo" src="assets/images/logo-footer.webp" alt="AKS Clinic" width="360" height="75" loading="lazy"><br><b>AKS Clinic – Hair &amp; Skin Clinic</b><br>C Block-1070, Sushant Lok 1, Near Vyapar Kendra, Sector 43, Gurugram, Haryana 122001</div>
- <div>Call: <a href="tel:08595300300" class="cta-call">Tap to Call</a><br>WhatsApp: <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." class="cta-whatsapp" target="_blank" rel="noopener">+91 84478 94987</a></div>
+ <div>Call: <a href="tel:08595300300" class="cta-call call_popup_open">Tap to Call</a><br>WhatsApp: <a href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." class="cta-whatsapp whatsapp_popup_open" target="_blank" rel="noopener">+91 84478 94987</a></div>
  <div style="width:100%;font-size:11.5px;opacity:.75">Results vary from person to person. *Final hair transplant cost depends on graft count, donor area and technique. © AKS Clinic</div>
 </div></footer>
 
 <div class="mbar">
- <a class="mb-call cta-call" href="tel:08595300300"><i class="fa-solid fa-phone"></i> Call Now</a>
- <a class="mb-wa cta-whatsapp" href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+ <a class="mb-call cta-call call_popup_open" href="tel:08595300300"><i class="fa-solid fa-phone"></i> Call Now</a>
+ <a class="mb-wa cta-whatsapp whatsapp_popup_open" href="https://wa.me/918447894987?text=Hi%21%20I%20saw%20your%20ad%20on%20Google%20and%20would%20like%20to%20get%20more%20information." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
 </div>
+<!-- CALL / WHATSAPP POPUP: capture the visitor's number before opening tel: / wa.me -->
+<div class="ctapopup" id="callPopup" role="dialog" aria-label="Enter your number to call">
+  <div class="ctapopup-card">
+    <div class="ctapopup-head"><p><i class="fa-solid fa-phone me-2"></i>Enter your number, we'll connect the call</p><button type="button" class="ctapopup-x" onclick="closeCallPopup()" aria-label="Close">&times;</button></div>
+    <div class="ctapopup-body">
+      <div class="ctapopup-input"><span>+91</span><input type="tel" inputmode="numeric" id="callPopupPhone" maxlength="10" placeholder="10-digit mobile number"></div>
+      <button type="button" class="ctapopup-btn ctapopup-btn-call call_popup_submit" id="callPopupSubmit" style="display:none">Call Now</button>
+    </div>
+  </div>
+</div>
+
+<div class="ctapopup" id="whatsappPopup" role="dialog" aria-label="Enter your number to chat on WhatsApp">
+  <div class="ctapopup-card">
+    <div class="ctapopup-head"><p><i class="fa-brands fa-whatsapp me-2"></i>Enter your number to chat</p><button type="button" class="ctapopup-x" onclick="closeWhatsappPopup()" aria-label="Close">&times;</button></div>
+    <div class="ctapopup-body">
+      <div class="ctapopup-input"><span>+91</span><input type="tel" inputmode="numeric" id="whatsappPopupPhone" maxlength="10" placeholder="10-digit mobile number"></div>
+      <button type="button" class="ctapopup-btn ctapopup-btn-wa whatsapp_popup_submit" id="whatsappPopupSubmit" style="display:none">Chat Now</button>
+    </div>
+  </div>
+</div>
+
 <script src="assets/js/script.js"></script>
 </body>
 </html>

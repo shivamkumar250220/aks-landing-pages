@@ -191,7 +191,7 @@ header.top{position:sticky;top:0;z-index:100}
 .docs.single{grid-template-columns:minmax(0,1fr);max-width:760px}
 
 /* call / whatsapp popup: capture number before opening tel: / wa.me */
-.ctapopup{display:none;position:fixed;left:16px;bottom:96px;z-index:999999;width:304px;max-width:88vw}
+.ctapopup{display:none;position:fixed;left:16px;bottom:24px;z-index:999999;width:304px;max-width:88vw}
 .ctapopup-card{background:#fff;border-radius:16px;box-shadow:0 14px 40px rgba(13,17,100,.32);overflow:hidden}
 .ctapopup-head{background:var(--br);padding:13px 14px 13px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .ctapopup-head p{margin:0;color:#fff;font-weight:700;font-size:.92rem;line-height:1.3;display:flex;align-items:center;font-family:Montserrat,sans-serif}
@@ -206,6 +206,10 @@ header.top{position:sticky;top:0;z-index:100}
 .ctapopup-btn-call{background:var(--br)}
 .ctapopup-btn-wa{background:var(--wa)}
 #whatsappPopup .ctapopup-head{background:var(--wa)}
+
+@media (max-width:767px){
+  .ctapopup{bottom:96px}
+}
 
 @media (max-width:420px){
   .ctapopup{bottom:80px;left:10px;width:280px}

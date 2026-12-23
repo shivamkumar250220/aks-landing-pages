@@ -103,4 +103,46 @@ if(bagal){const bstep=d=>bagal.scrollBy({left:d*bagal.clientWidth*0.8,behavior:'
 document.getElementById('bprev').onclick=()=>bstep(-1);
 document.getElementById('bnext').onclick=()=>bstep(1);
 bagal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')bstep(1);if(e.key==='ArrowLeft')bstep(-1)});}
+
+/* ---- Call / WhatsApp popup: capture the number, send to CRM, then open tel:/wa.me ---- */
+(function(){
+const callBox=document.getElementById('callPopup'),waBox=document.getElementById('whatsappPopup');
+if(!callBox||!waBox)return;
+const callPhone=document.getElementById('callPopupPhone'),waPhone=document.getElementById('whatsappPopupPhone');
+const callBtn=document.getElementById('callPopupSubmit'),waBtn=document.getElementById('whatsappPopupSubmit');
+let callLink='',waLink='';
+function openCallPopup(el){callLink=el.getAttribute('href')||callLink;waBox.style.display='none';callBox.style.display='block';callPhone.focus();}
+function openWaPopup(el){waLink=el.getAttribute('href')||waLink;callBox.style.display='none';waBox.style.display='block';waPhone.focus();}
+window.closeCallPopup=()=>{callBox.style.display='none'};
+window.closeWhatsappPopup=()=>{waBox.style.display='none'};
+document.querySelectorAll('.call_popup_open').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openCallPopup(a)}));
+document.querySelectorAll('.whatsapp_popup_open').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openWaPopup(a)}));
+function bindPhone(input,btn){input.addEventListener('input',()=>{let d=input.value.replace(/\D/g,'').slice(0,10);if(input.value!==d)input.value=d;btn.style.display=d.length===10?'block':'none'})}
+bindPhone(callPhone,callBtn);bindPhone(waPhone,waBtn);
+function sendToCrm(cta,phone,ctaLink){
+const data={cta,phone,cta_link:ctaLink,landing_page:location.href,referrer:document.referrer||'',device:device()};
+Object.keys(attr).forEach(k=>{if(k!=='fbc_ts')data[k]=attr[k]});
+data.fbp=cookie('_fbp');
+data.fbc=cookie('_fbc')||(attr.fbclid?'fb.1.'+attr.fbc_ts+'.'+attr.fbclid:'');
+return fetch('popup-submit.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).catch(()=>{});
+}
+callBtn.addEventListener('click',()=>{
+const phone=callPhone.value;
+if(phone.length!==10||!/^[6-9]/.test(phone))return;
+callBtn.disabled=true;
+sendToCrm('call',phone,callLink).then(()=>{
+callBtn.disabled=false;callBox.style.display='none';callPhone.value='';callBtn.style.display='none';
+window.location.assign(callLink);
+});
+});
+waBtn.addEventListener('click',()=>{
+const phone=waPhone.value;
+if(phone.length!==10||!/^[6-9]/.test(phone))return;
+waBtn.disabled=true;
+sendToCrm('whatsapp',phone,waLink).then(()=>{
+waBtn.disabled=false;waBox.style.display='none';waPhone.value='';waBtn.style.display='none';
+window.location.href=waLink;
+});
+});
+})();
 })();

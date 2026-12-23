@@ -60,8 +60,8 @@
   var qs = new URLSearchParams(location.search), attrib = {};
   ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid'].forEach(function(k){ if(qs.get(k)) attrib[k]=qs.get(k); });
 
-  function openCallPopup(el){ callLink = el.getAttribute('href') || callLink; callBox.style.display = 'block'; callPhone.focus(); }
-  function openWaPopup(el){ waLink = el.getAttribute('href') || waLink; waBox.style.display = 'block'; waPhone.focus(); }
+  function openCallPopup(el){ callLink = el.getAttribute('href') || callLink; waBox.style.display = 'none'; callBox.style.display = 'block'; callPhone.focus(); }
+  function openWaPopup(el){ waLink = el.getAttribute('href') || waLink; callBox.style.display = 'none'; waBox.style.display = 'block'; waPhone.focus(); }
   window.closeCallPopup = function(){ callBox.style.display = 'none'; };
   window.closeWhatsappPopup = function(){ waBox.style.display = 'none'; };
 
